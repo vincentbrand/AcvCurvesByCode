@@ -1,0 +1,40 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Build/artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test/coverage
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+.nox/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs and OS
+*.log
+.DS_Store
+
+# Local env
+.env
+.env.*
+
+# Ignore contents of all folders
+*/

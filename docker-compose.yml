@@ -1,0 +1,16 @@
+services:
+  acv-curves:
+    build: .
+    image: acv-curves:latest
+    container_name: acv-curves
+    volumes:
+      - ./input:/input:ro
+      - ./output:/output
+      - ./curves:/curves:ro
+    command:
+      [
+        "--input", "/input",
+        "--output", "/output",
+        "--curves", "/curves/karmaura-test.acv",
+        "--overwrite"
+      ]
